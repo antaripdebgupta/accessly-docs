@@ -580,6 +580,12 @@ export const componentPropsMap: Record<string, ComponentPropsSection[]> = {
           description: "",
         },
         {
+          name: "returnFocusTo",
+          type: "FocusTargetRef",
+          required: false,
+          description: "",
+        },
+        {
           name: "id",
           type: "string",
           required: false,
@@ -871,6 +877,12 @@ export const componentPropsMap: Record<string, ComponentPropsSection[]> = {
           description: "",
         },
         {
+          name: "returnFocusTo",
+          type: "FocusTargetRef",
+          required: false,
+          description: "",
+        },
+        {
           name: "id",
           type: "string",
           required: false,
@@ -902,15 +914,14 @@ export const componentPropsMap: Record<string, ComponentPropsSection[]> = {
           name: "size",
           type: "'sm' | 'md' | 'lg' | 'xl'",
           required: false,
-          description:
-            'Max width — matches this library\'s small/medium/large content sizes. Default "md".',
+          description: "Max width — matches library standard content sizes (sm, md, lg).",
           defaultValue: '"md"',
         },
         {
           name: "showCloseButton",
           type: "boolean",
           required: false,
-          description: 'Shows the top-right "X" close button. Default true.',
+          description: "Shows the top-right close icon button.",
           defaultValue: "true",
         },
       ],
@@ -935,6 +946,12 @@ export const componentPropsMap: Record<string, ComponentPropsSection[]> = {
         {
           name: "onOpenChange",
           type: "(open: boolean) => void",
+          required: false,
+          description: "",
+        },
+        {
+          name: "returnFocusTo",
+          type: "FocusTargetRef",
           required: false,
           description: "",
         },
