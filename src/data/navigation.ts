@@ -54,6 +54,23 @@ export const gettingStartedNav: NavSection[] = [
       },
     ],
   },
+  {
+    title: "Testing",
+    items: [
+      {
+        title: "Composition tests",
+        href: "/test",
+        description:
+          "Interactive keyboard-only playground for testing nested Accessly UI components together (Combobox, Tooltip, DropdownMenu, Toast, and DataTable).",
+      },
+      {
+        title: "Before & after (1.0.1 vs 1.0.2)",
+        href: "/test/before-after",
+        description:
+          "Side-by-side recorded focus outcomes running identical keyboard sequences against published Accessly UI 1.0.1 and 1.0.2.",
+      },
+    ],
+  },
 ];
 
 export const componentsNav: NavSection[] = [

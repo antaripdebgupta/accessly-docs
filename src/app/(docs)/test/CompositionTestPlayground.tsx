@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import {
   Button,
   Dialog,
@@ -386,8 +387,14 @@ function DataTableComposition() {
 export default function CompositionTestPage() {
   return (
     <ToastProvider placement="bottom-right">
-      <main className="mx-auto max-w-3xl space-y-6 p-6 pb-24">
+      <div className="mx-auto max-w-3xl space-y-6 p-6 pb-24">
         <h1 className="text-2xl font-bold">Composition tests (keyboard only)</h1>
+        <p className="text-text-secondary text-sm">
+          See what these fixes changed:{" "}
+          <Link href="/test/before-after" className="hover:text-text-primary underline">
+            Before &amp; after, 1.0.1 vs 1.0.2
+          </Link>
+        </p>
 
         <Scenario
           title="1. Combobox inside Dialog"
@@ -451,7 +458,7 @@ export default function CompositionTestPage() {
         >
           <DataTableComposition />
         </Scenario>
-      </main>
+      </div>
       <FocusMonitor />
     </ToastProvider>
   );

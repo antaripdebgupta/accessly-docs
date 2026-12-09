@@ -19,6 +19,8 @@ describe("Navigation Link Integrity", () => {
       "/docs/packages",
       "/docs/theming",
       "/docs/accessibility",
+      "/test",
+      "/test/before-after",
     ]);
     expect(componentRoutes).toContain("/components/button");
     expect(componentRoutes).toContain("/components/dialog");
@@ -34,13 +36,15 @@ describe("Navigation Link Integrity", () => {
       "/docs/packages",
       "/docs/theming",
       "/docs/accessibility",
+      "/test",
+      "/test/before-after",
     ]);
 
     const knownComponentSlugs = new Set(Object.keys(componentRegistry));
 
     for (const section of allNavSections) {
       for (const item of section.items) {
-        if (item.href.startsWith("/docs/")) {
+        if (item.href.startsWith("/docs/") || item.href.startsWith("/test")) {
           expect(knownDocRoutes.has(item.href)).toBe(true);
         } else if (item.href.startsWith("/components/")) {
           const slug = item.href.replace("/components/", "");

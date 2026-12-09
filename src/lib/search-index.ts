@@ -16,7 +16,7 @@ export function buildSearchIndex(): SearchEntry[] {
   // Index documentation guides
   for (const section of allNavSections) {
     for (const item of section.items) {
-      if (item.href.startsWith("/docs/")) {
+      if (item.href.startsWith("/docs/") || item.href.startsWith("/test")) {
         entries.push({
           id: item.href,
           title: item.title,
